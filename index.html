@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; media-src 'self'; img-src 'self'; style-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+  <title>8Remote — Control your Mac from iPhone and iPad</title>
+  <meta name="description" content="See and control your Mac from an iPhone, iPad or another Mac. Pair with a QR code on a trusted local network, or reconnect over Tailscale.">
+  <meta property="og:title" content="8Remote — Control your Mac from iPhone and iPad">
+  <meta property="og:type" content="website">
+  <meta property="og:description" content="See and control your Mac from an iPhone, iPad or another Mac. Pair with a QR code on a trusted local network, or reconnect over Tailscale.">
+  <meta property="og:image" content="https://8b1t.github.io/8remote-site/media/overview.jpg">
+  <meta property="og:url" content="https://8b1t.github.io/8remote-site/">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://8b1t.github.io/8remote-site/">
+  <link rel="icon" type="image/png" href="media/icon.png">
+  <link rel="apple-touch-icon" href="media/icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="media/icon.png" width="34" height="34" alt="">8Remote</a>
+    <nav aria-label="Main"><a href="index.html" aria-current="page">Overview</a><a href="support.html">Support</a><a href="changelog.html">Changelog</a><a href="privacy.html">Privacy</a></nav>
+  </div>
+</header>
+<main id="main" class="wrap">
+
+  <section class="hero" aria-labelledby="intro">
+    <div>
+      <p class="eyebrow">Remote desktop · Apple silicon</p>
+      <h1 id="intro">Control your Mac from your iPhone or iPad.</h1>
+      <p class="lede">Open a file, edit a slide, or run a presentation from across the room. Your work stays on the Mac.</p>
+      <div class="actions">
+        <a class="button" href="support.html">Setup guide <span aria-hidden="true">→</span></a>
+        <a class="button secondary" href="https://github.com/8b1t/8Remote">View source</a>
+      </div>
+    </div>
+    <figure>
+      <video controls playsinline preload="none" poster="media/overview.jpg" width="1280" height="720" aria-label="8Remote demo with a sample slide deck on a Mac and iPhone" aria-describedby="video-caption">
+        <source src="media/8remote.mp4" type="video/mp4">
+        <track kind="captions" label="English" srclang="en" src="media/8remote-en.vtt">
+        <a href="media/8remote.mp4">Watch the demo</a>
+      </video>
+      <figcaption id="video-caption"><span>Demo · Edit a slide from iPhone</span><span>00:21</span></figcaption>
+    </figure>
+  </section>
+  <ul class="facts" aria-label="Features">
+    <li>No 8Remote account</li><li>Encrypted sessions</li><li>Local Wi-Fi</li><li>Optional Tailscale</li>
+  </ul>
+  <section class="steps" aria-labelledby="how">
+    <p class="eyebrow">Getting started</p>
+    <h2 id="how">From your desk to your hand</h2>
+    <ol class="grid">
+      <li><span class="step" aria-hidden="true">01</span><h3>Share your screen</h3><p>Open 8Remote on your Mac, select Share and grant Screen Recording. Choose Start Sharing, then show the QR code.</p></li>
+      <li><span class="step" aria-hidden="true">02</span><h3>Scan to connect</h3><p>On the same network, scan the code in 8Remote on your iPhone or iPad. You can also paste an invite on a second Mac.</p></li>
+      <li><span class="step" aria-hidden="true">03</span><h3>Take control</h3><p>Enable remote input on the Mac. Tap to click, scroll with two fingers and type with the keyboard. Stop sharing from the Mac whenever you like.</p></li>
+    </ol>
+  </section>
+  <aside class="questions">
+    <div><h2>Working away from home?</h2><p>Pair once over Tailscale, then reconnect to your saved Mac.</p></div>
+    <a class="button" href="support.html#reconnect">Saved Mac setup <span aria-hidden="true">→</span></a>
+  </aside>
+  <section class="availability" id="availability">
+    <h2>Availability</h2>
+    <p>8Remote is in development. The <a href="https://github.com/8b1t/8Remote">source code</a> is available now. The Mac download and App Store link will appear here after release.</p>
+    <p>Sharing requires an Apple silicon Mac with macOS 15 or later. Viewing requires iOS 17, iPadOS 17 or a compatible Mac.</p>
+  </section>
+</main>
+<footer>
+  <div class="wrap">
+    <span>8Remote · <a href="https://github.com/8b1t/8Remote">8b1t on GitHub</a></span>
+    <div class="links"><a href="support.html">Support</a><a href="privacy.html">Privacy policy</a><a href="changelog.html">Changelog</a></div>
+  </div>
+</footer>
+</body>
+</html>
